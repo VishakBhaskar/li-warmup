@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(*)",
+      "Read",
+      "Write",
+      "Edit",
+      "MultiEdit",
+      "WebFetch",
+      "mcp__*"
+    ],
+    "deny": [],
+    "additionalDirectories": [
+      "V:\\projects\\li-warmup\\linkedin-warmup\\backend\\app"
+    ]
+  }
+}
